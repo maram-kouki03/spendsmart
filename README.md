@@ -58,8 +58,8 @@ Supervisor: **Dr. Maroua Nouioua** · **SUP'COM** · Projet Web 2026/2027
 | --- | --- | --- |
 | 1. [✨ About](#-about) | 6. [🔐 Security](#-security) | 11. [🔌 API overview](#-api-overview) |
 | 2. [🎯 Features](#-features) | 7. [⚡ Performance](#-performance) | 12. [🎨 Design](#-design) |
-| 3. [🗺️ Sitemap](#️-sitemap) | 8. [🚀 Deployment](#-deployment) | 13. [📸 Screenshots](#-screenshots) |
-| 4. [🏗️ Architecture (UML)](#️-architecture-uml) | 9. [💻 Run it locally](#-run-it-locally) | 14. [👥 Team](#-team) |
+| 3. [🗺️ Sitemap](#️-sitemap) | 8. [🚀 Deployment](#-deployment) | 13. [👥 Team](#-team) |
+| 4. [🏗️ Architecture (UML)](#️-architecture-uml) | 9. [💻 Run it locally](#-run-it-locally) | |
 | 5. [🧰 Tech stack](#-tech-stack) | 10. [📁 Project structure](#-project-structure) | |
 
 ---
@@ -812,49 +812,15 @@ A warm **cream and gold** theme that is friendly, calm and easy to read.
 
 ---
 
-## 📸 Screenshots
-
-<!--
-  TODO: add screenshots of the live app here.
-  Put the images in docs/screenshots/ with these names (PNG, ~1280 px wide):
-    docs/screenshots/landing.png
-    docs/screenshots/dashboard.png
-    docs/screenshots/add-purchase.png
-    docs/screenshots/budgets.png
-    docs/screenshots/shared.png
-    docs/screenshots/mobile.png
-  Then replace this comment with the table below (remove the HTML comment markers around it):
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/landing.png" alt="Landing page" width="100%"><br><b>🏠 Landing</b></td>
-    <td align="center"><img src="docs/screenshots/dashboard.png" alt="Dashboard" width="100%"><br><b>📊 Dashboard</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/add-purchase.png" alt="Add a purchase" width="100%"><br><b>🛒 Add a purchase</b></td>
-    <td align="center"><img src="docs/screenshots/budgets.png" alt="Budgets" width="100%"><br><b>🎯 Budgets</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/shared.png" alt="Shared expenses" width="100%"><br><b>🤝 Shared expenses</b></td>
-    <td align="center"><img src="docs/screenshots/mobile.png" alt="Mobile view" width="100%"><br><b>📱 Mobile</b></td>
-  </tr>
-</table>
--->
-
-> [!NOTE]
-> Screenshots are coming soon. In the meantime, try the **[live demo](https://spendsmart-tn.vercel.app)** 🚀
-
----
-
 ## 👥 Team
 
 <div align="center">
 
-| | Member | Role |
-| :---: | --- | --- |
-| 👩‍💻 | **Maram Kouki** | [role] |
-| 👩‍💻 | **Imen Khedimallah** | [role] |
-| 👩‍💻 | **Emna Borchani** | [role] |
+| | Member |
+| :---: | --- |
+| 👩‍💻 | **Maram Kouki** |
+| 👩‍💻 | **Imen Khedimallah** |
+| 👩‍💻 | **Emna Borchani** |
 
 **Supervisor:** Dr. Maroua Nouioua<br>
 **SUP'COM** · Projet Web 2026/2027 · Group 13
